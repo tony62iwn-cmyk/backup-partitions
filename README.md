@@ -13,3 +13,7 @@ Before GSI, root or module, backup these partitions. If boot fails, you can flas
 
 ## Warning
 Never share nvram/nvdata/IMEI backups. This script does not touch them.
+
+## Download
+
+Download the zip from Releases, unzip it, then follow steps above.
